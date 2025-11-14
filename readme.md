@@ -29,7 +29,7 @@ pip install numpy skyfield colorama
 ### 3. Run the Script
 
 ```bash
-python zenith_scanner.py
+python nova.py
 ```
 
 The script will automatically download required NASA ephemeris files (~300MB each) on first run.
