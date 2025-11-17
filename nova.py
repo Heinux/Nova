@@ -472,7 +472,6 @@ def main():
             'Leo M': Star(ra_hours=10 + 34 / 60 + 28.8 / 3600, dec_degrees=14 + 19 / 60 + 48 / 3600),
             'Sextans II': Star(ra_hours=10 + 11 / 60 + 43.2 / 3600, dec_degrees=-(1 + 27 / 60 + 36 / 3600)), 
             'Virgo III': Star(ra_hours=12 + 20 / 60 + 2.4 / 3600, dec_degrees=-(0 + 12 / 60 + 0 / 3600)), 
-            'Pegasus W': Star(ra_hours=23 + 1 / 60 + 49.3 / 3600, dec_degrees=32 + 5 / 60 + 52 / 3600),
             'M31 (Andromeda Galaxy)': Star(ra_hours=0 + 42 / 60 + 44.16 / 3600, dec_degrees=41 + 16 / 60 + 8.4 / 3600), 
             'M32': Star(ra_hours=0 + 42 / 60 + 41.76 / 3600, dec_degrees=40 + 51 / 60 + 54.0 / 3600),
             'M110 (NGC 205)': Star(ra_hours=0 + 40 / 60 + 22.08 / 3600, dec_degrees=41 + 41 / 60 + 6.0 / 3600),
@@ -497,7 +496,6 @@ def main():
             'Andromeda XIX': Star(ra_hours=0 + 19 / 60 + 32.16 / 3600, dec_degrees=35 + 2 / 60 + 38.4 / 3600),
             'Andromeda XX': Star(ra_hours=0 + 7 / 60 + 30.72 / 3600, dec_degrees=35 + 7 / 60 + 51.6 / 3600),
             'Andromeda XXI': Star(ra_hours=23 + 54 / 60 + 47.88 / 3600, dec_degrees=42 + 28 / 60 + 15.6 / 3600),
-            'Andromeda XXII': Star(ra_hours=1 + 27 / 60 + 40.08 / 3600, dec_degrees=28 + 5 / 60 + 24.0 / 3600),
             'Andromeda XXIII': Star(ra_hours=1 + 29 / 60 + 21.84 / 3600, dec_degrees=38 + 43 / 60 + 8.4 / 3600),
             'Andromeda XXIV': Star(ra_hours=0 + 37 / 60 + 27.12 / 3600, dec_degrees=46 + 29 / 60 + 38.4 / 3600),
             'Andromeda XXV': Star(ra_hours=0 + 30 / 60 + 8.88 / 3600, dec_degrees=46 + 51 / 60 + 7.2 / 3600),
@@ -509,9 +507,14 @@ def main():
             'Andromeda XXXI (Lacerta I)': Star(ra_hours=22 + 49 / 60 + 49.0 / 3600, dec_degrees=41 + 16 / 60 + 37.2 / 3600),
             'Andromeda XXXII (Cassiopeia III)': Star(ra_hours=23 + 29 / 60 + 59.0 / 3600, dec_degrees=49 + 37 / 60 + 58.8 / 3600),
             'Andromeda XXXIII (Perseus I)': Star(ra_hours=2 + 10 / 60 + 9.1 / 3600, dec_degrees=41 + 51 / 60 + 10.8 / 3600),
-            'Andromeda XXXIV (Pegasus V)': Star(ra_hours=22 + 24 / 60 + 30.0 / 3600, dec_degrees=34 + 30 / 60 + 0.0 / 3600),
-            'Andromeda XXXV': Star(ra_hours=0 + 26 / 60 + 38.64 / 3600, dec_degrees=40 + 6 / 60 + 28.8 / 3600),
-            'M33 (Triangulum Galaxy)': Star(ra_hours=1 + 33 / 60 + 50.9 / 3600, dec_degrees=30 + 39 / 60 + 37 / 3600), 
+            'Andromeda XXXIV (Pegasus V)': Star(ra_hours=23 + 18 / 60 + 27.89 / 3600, dec_degrees=33 + 21 / 60 + 35.61 / 3600), # Discovered 2022, ultra-faint dwarf satellite of M31
+            'Pegasus VII': Star(ra_hours=23 + 1 / 60 + 49.3 / 3600, dec_degrees=32 + 5 / 60 + 52 / 3600), # NEW 2025, ultra-faint dwarf satellite of M31
+            'Andromeda XXXV': Star(ra_hours=0 + 26 / 60 + 38.60 / 3600, dec_degrees=40 + 6 / 60 + 29.3 / 3600), # NEW 2025, faintest known dwarf satellite of M31
+            'M33 (Triangulum Galaxy)': Star(ra_hours=1 + 33 / 60 + 50.9 / 3600, dec_degrees=30 + 39 / 60 + 37 / 3600),
+            'Triangulum IV': Star(ra_hours=1 + 28 / 60 + 38.93 / 3600, dec_degrees=30 + 59 / 60 + 3.6 / 3600), # NEW 2024 TODO : confirm position
+            'Andromeda XXII': Star(ra_hours=1 + 27 / 60 + 40.08 / 3600, dec_degrees=28 + 5 / 60 + 24.0 / 3600), # Possible Triangullum dwarf
+            'Pisces VII': Star(ra_hours=1 + 21 / 60 + 40.6 / 3600, dec_degrees=26 + 23 / 60 + 28 / 3600), # Discovered 2021, confirmed as M33 satellite
+            'Pisces Dwarf (LGS 3)': Star(ra_hours=1 + 3 / 60 + 55 / 3600, dec_degrees=21 + 53 / 60 + 6 / 3600), # Discovered 1990s, possible satellite
             'NGC 3109': Star(ra_hours=10 + 3 / 60 + 6.88 / 3600, dec_degrees=-(26 + 9 / 60 + 34.5 / 3600)),
             'Sextans A (DDO 75)': Star(ra_hours=10 + 11 / 60 + 0.8 / 3600, dec_degrees=-(4 + 41 / 60 + 34.2 / 3600)),
             'Sextans B (DDO 70)': Star(ra_hours=10 + 0 / 60 + 0.1 / 3600, dec_degrees=5 + 19 / 60 + 56 / 3600),
@@ -534,7 +537,7 @@ def main():
         coarse_angle_tolerance=Angle(degrees=1.0),
         fine_angle_tolerance=Angle(degrees=0.1),
     )
-    START_YEAR, END_YEAR = 33, 2027
+    START_YEAR, END_YEAR = 1970, 2027
     try:
         scanner = ZenithScanner(config)
         scanner.run_scan(START_YEAR, END_YEAR)
