@@ -430,7 +430,7 @@ class ZenithScanner:
 def main():
     """Main entry point for zenith scanner."""
     init(autoreset=True)
-    LAT, LON = 29.979199696658334, 31.134296090163016
+    LAT, LON = 29.9792432, 31.134296090163016
     antipode_lat, antipode_lon = calculate_antipode_wgs84(LAT, LON)
     print(f"\n{Fore.CYAN}Antipode Calculation:{Style.RESET_ALL}")
     print(f"  Location: ({LAT:.6f}°, {LON:.6f}°)")
@@ -440,8 +440,9 @@ def main():
         observer_lon=LON,
         sphinx_lat=29.9753,
         sphinx_lon=31.1376,
-        sphinx_azimuth=90.0,
+        sphinx_azimuth=90.0,     
         object_to_scan = {
+            # Milky Way Satellites
             'Large Magellanic Cloud (LMC)': Star(ra_hours=5 + 23 / 60 + 34 / 3600, dec_degrees=-(69 + 45 / 60 + 24 / 3600)),
             'Small Magellanic Cloud (SMC)': Star(ra_hours=0 + 52 / 60 + 44.8 / 3600, dec_degrees=-(72 + 49 / 60 + 43 / 3600)),
             'Sagittarius dSph (SagDEG)': Star(ra_hours=18 + 55 / 60 + 19.5 / 3600, dec_degrees=-(30 + 32 / 60 + 43 / 3600)),
@@ -470,9 +471,11 @@ def main():
             'Aquarius III': Star(ra_hours=23 + 48 / 60 + 52.32 / 3600, dec_degrees=-(3 + 29 / 60 + 20.4 / 3600)),
             'Leo K': Star(ra_hours=10 + 46 / 60 + 14.4 / 3600, dec_degrees=11 + 59 / 60 + 24 / 3600),
             'Leo M': Star(ra_hours=10 + 34 / 60 + 28.8 / 3600, dec_degrees=14 + 19 / 60 + 48 / 3600),
-            'Sextans II': Star(ra_hours=10 + 11 / 60 + 43.2 / 3600, dec_degrees=-(1 + 27 / 60 + 36 / 3600)), 
-            'Virgo III': Star(ra_hours=12 + 20 / 60 + 2.4 / 3600, dec_degrees=-(0 + 12 / 60 + 0 / 3600)), 
-            'M31 (Andromeda Galaxy)': Star(ra_hours=0 + 42 / 60 + 44.16 / 3600, dec_degrees=41 + 16 / 60 + 8.4 / 3600), 
+            'Sextans II': Star(ra_hours=10 + 11 / 60 + 43.2 / 3600, dec_degrees=-(1 + 27 / 60 + 36 / 3600)),
+            'Virgo III': Star(ra_hours=12 + 20 / 60 + 2.4 / 3600, dec_degrees=-(0 + 12 / 60 + 0 / 3600)),
+
+            # Andromeda (M31) Satellites
+            'M31 (Andromeda Galaxy)': Star(ra_hours=0 + 42 / 60 + 44.16 / 3600, dec_degrees=41 + 16 / 60 + 8.4 / 3600),
             'M32': Star(ra_hours=0 + 42 / 60 + 41.76 / 3600, dec_degrees=40 + 51 / 60 + 54.0 / 3600),
             'M110 (NGC 205)': Star(ra_hours=0 + 40 / 60 + 22.08 / 3600, dec_degrees=41 + 41 / 60 + 6.0 / 3600),
             'NGC 147': Star(ra_hours=0 + 33 / 60 + 12.0 / 3600, dec_degrees=48 + 30 / 60 + 32.4 / 3600),
@@ -481,7 +484,7 @@ def main():
             'Andromeda II': Star(ra_hours=1 + 16 / 60 + 29.76 / 3600, dec_degrees=33 + 25 / 60 + 8.4 / 3600),
             'Andromeda III': Star(ra_hours=0 + 35 / 60 + 33.84 / 3600, dec_degrees=36 + 29 / 60 + 52.8 / 3600),
             'Andromeda V': Star(ra_hours=1 + 10 / 60 + 17.04 / 3600, dec_degrees=47 + 37 / 60 + 40.8 / 3600),
-            'Andromeda VI (Pegasus Dwarf Spheroidal)': Star(ra_hours=23 + 51 / 60 + 46.32 / 3600, dec_degrees=24 + 34 / 60 + 58.8 / 3600),
+            'Andromeda VI (Pegasus Dwarf Spheroidal)': Star(ra_hours=23 + 51 / 60 + 46.3 / 3600, dec_degrees=24 + 34 / 60 + 57.0 / 3600),
             'Andromeda VII (Cassiopeia Dwarf)': Star(ra_hours=23 + 26 / 60 + 30.84 / 3600, dec_degrees=50 + 41 / 60 + 31.2 / 3600),
             'Andromeda IX': Star(ra_hours=0 + 52 / 60 + 53.04 / 3600, dec_degrees=43 + 11 / 60 + 56.4 / 3600),
             'Andromeda X': Star(ra_hours=1 + 6 / 60 + 34.8 / 3600, dec_degrees=44 + 48 / 60 + 14.4 / 3600),
@@ -496,6 +499,7 @@ def main():
             'Andromeda XIX': Star(ra_hours=0 + 19 / 60 + 32.16 / 3600, dec_degrees=35 + 2 / 60 + 38.4 / 3600),
             'Andromeda XX': Star(ra_hours=0 + 7 / 60 + 30.72 / 3600, dec_degrees=35 + 7 / 60 + 51.6 / 3600),
             'Andromeda XXI': Star(ra_hours=23 + 54 / 60 + 47.88 / 3600, dec_degrees=42 + 28 / 60 + 15.6 / 3600),
+            'Andromeda XXII': Star(ra_hours=1 + 27 / 60 + 40.08 / 3600, dec_degrees=28 + 5 / 60 + 24.0 / 3600),
             'Andromeda XXIII': Star(ra_hours=1 + 29 / 60 + 21.84 / 3600, dec_degrees=38 + 43 / 60 + 8.4 / 3600),
             'Andromeda XXIV': Star(ra_hours=0 + 37 / 60 + 27.12 / 3600, dec_degrees=46 + 29 / 60 + 38.4 / 3600),
             'Andromeda XXV': Star(ra_hours=0 + 30 / 60 + 8.88 / 3600, dec_degrees=46 + 51 / 60 + 7.2 / 3600),
@@ -507,14 +511,26 @@ def main():
             'Andromeda XXXI (Lacerta I)': Star(ra_hours=22 + 49 / 60 + 49.0 / 3600, dec_degrees=41 + 16 / 60 + 37.2 / 3600),
             'Andromeda XXXII (Cassiopeia III)': Star(ra_hours=23 + 29 / 60 + 59.0 / 3600, dec_degrees=49 + 37 / 60 + 58.8 / 3600),
             'Andromeda XXXIII (Perseus I)': Star(ra_hours=2 + 10 / 60 + 9.1 / 3600, dec_degrees=41 + 51 / 60 + 10.8 / 3600),
-            'Andromeda XXXIV (Pegasus V)': Star(ra_hours=23 + 18 / 60 + 27.89 / 3600, dec_degrees=33 + 21 / 60 + 35.61 / 3600), # Discovered 2022, ultra-faint dwarf satellite of M31
-            'Pegasus VII': Star(ra_hours=23 + 1 / 60 + 49.3 / 3600, dec_degrees=32 + 5 / 60 + 52 / 3600), # NEW 2025, ultra-faint dwarf satellite of M31
-            'Andromeda XXXV': Star(ra_hours=0 + 26 / 60 + 38.60 / 3600, dec_degrees=40 + 6 / 60 + 29.3 / 3600), # NEW 2025, faintest known dwarf satellite of M31
+            'Andromeda XXXIV (Pegasus V)': Star(ra_hours=23 + 18 / 60 + 27.89 / 3600, dec_degrees=33 + 21 / 60 + 35.61 / 3600),
+            'Pegasus VII': Star(ra_hours=23 + 1 / 60 + 49.3 / 3600, dec_degrees=32 + 5 / 60 + 52 / 3600),
+            'Andromeda XXXV': Star(ra_hours=0 + 26 / 60 + 38.60 / 3600, dec_degrees=40 + 6 / 60 + 29.3 / 3600),
+
+            # Triangulum Galaxy (M33) and Satellites
             'M33 (Triangulum Galaxy)': Star(ra_hours=1 + 33 / 60 + 50.9 / 3600, dec_degrees=30 + 39 / 60 + 37 / 3600),
-            'Triangulum IV': Star(ra_hours=1 + 28 / 60 + 38.93 / 3600, dec_degrees=30 + 59 / 60 + 3.6 / 3600), # NEW 2024 TODO : confirm position
-            'Andromeda XXII': Star(ra_hours=1 + 27 / 60 + 40.08 / 3600, dec_degrees=28 + 5 / 60 + 24.0 / 3600), # Possible Triangullum dwarf
-            'Pisces VII': Star(ra_hours=1 + 21 / 60 + 40.6 / 3600, dec_degrees=26 + 23 / 60 + 28 / 3600), # Discovered 2021, confirmed as M33 satellite
-            'Pisces Dwarf (LGS 3)': Star(ra_hours=1 + 3 / 60 + 55 / 3600, dec_degrees=21 + 53 / 60 + 6 / 3600), # Discovered 1990s, possible satellite
+            'Triangulum IV': Star(ra_hours=1 + 28 / 60 + 38.93 / 3600, dec_degrees=30 + 59 / 60 + 3.6 / 3600),
+            'Pisces VII': Star(ra_hours=1 + 21 / 60 + 40.6 / 3600, dec_degrees=26 + 23 / 60 + 28 / 3600),
+            'Pisces Dwarf (LGS 3)': Star(ra_hours=1 + 3 / 60 + 55 / 3600, dec_degrees=21 + 53 / 60 + 6 / 3600),
+
+            # M83 (Southern Pinwheel Galaxy) and Satellites
+            'M83 (Southern Pinwheel Galaxy)': Star(ra_hours=13 + 37 / 60 + 0.919 / 3600, dec_degrees=-(29 + 51 / 60 + 56.74 / 3600)),
+            'NGC 5264 (M83 Satellite)': Star(ra_hours=13 + 41 / 60 + 36.683 / 3600, dec_degrees=-(29 + 54 / 60 + 47.25 / 3600)),
+            'PGC 47885 (M83-dE1)': Star(ra_hours=13 + 40 / 60 + 18.0 / 3600, dec_degrees=-(30 + 7 / 60 + 3.0 / 3600)),
+            'PGC 48111 (M83-dE2)': Star(ra_hours=13 + 42 / 60 + 39.4 / 3600, dec_degrees=-(28 + 2 / 60 + 42.0 / 3600)),
+            'UGCA 365 (M83 Satellite)': Star(ra_hours=13 + 43 / 60 + 48.0 / 3600, dec_degrees=-(29 + 14 / 60 + 6.0 / 3600)),
+            'dw1341-29 (M83 Satellite)': Star(ra_hours=13 + 44 / 60 + 32.6 / 3600, dec_degrees=-(29 + 27 / 60 + 27.0 / 3600)),
+            'KK 208 (M83 Stream/Dwarf)': Star(ra_hours=13 + 46 / 60 + 30.0 / 3600, dec_degrees=-(28 + 59 / 60 + 0.0 / 3600)),
+
+            # Other Nearby Dwarf Galaxies
             'NGC 3109': Star(ra_hours=10 + 3 / 60 + 6.88 / 3600, dec_degrees=-(26 + 9 / 60 + 34.5 / 3600)),
             'Sextans A (DDO 75)': Star(ra_hours=10 + 11 / 60 + 0.8 / 3600, dec_degrees=-(4 + 41 / 60 + 34.2 / 3600)),
             'Sextans B (DDO 70)': Star(ra_hours=10 + 0 / 60 + 0.1 / 3600, dec_degrees=5 + 19 / 60 + 56 / 3600),
